@@ -1,0 +1,7 @@
+url: https://github.com/fanjingtaoboy-dotcom/dsh-task-notifications
+name: fanjingtaoboy-dotcom/dsh-task-notifications
+category: notify
+description:
+  en: DeepSeek Harness macOS plugin that sends clickable notifications when tasks finish, fail, or wait for user authorization.
+  zh: DeepSeek Harness macOS 任务提醒插件：任务完成、失败或等待用户授权时发送可点击的 macOS 系统通知。
+tarball: https://github.com/fanjingtaoboy-dotcom/dsh-task-notifications/releases/download/v0.6.1/local-dsh-task-notifications-0.6.1.tgz
